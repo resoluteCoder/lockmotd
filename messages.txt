@@ -1,0 +1,2 @@
+# One message per line. Lines starting with # are ignored.
+# Example message: Somewhere out there, a dog is proud of you.
